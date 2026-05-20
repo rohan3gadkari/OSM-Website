@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+<h1>OSM Dashboard</h1>
+<button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+<ul>
+<li>Home</li>
+<li>Upload PDF</li>
+<li>Marks Entry</li>
+<li>Results</li>
+</ul>
+</div>
+
+<div class="main">
+
+<div class="card">
+<h2>Upload Answer Sheet</h2>
+<input type="file" id="pdfUpload" accept="application/pdf">
+<iframe id="pdfViewer"></iframe>
+</div>
+
+<div class="card">
+<h2>Marks Entry</h2>
+
+<input type="number" id="m1" placeholder="Q1">
+<input type="number" id="m2" placeholder="Q2">
+<input type="number" id="m3" placeholder="Q3">
+
+<button onclick="calculateMarks()">Calculate</button>
+
+<h3 id="total"></h3>
+
+</div>
+
+</div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
